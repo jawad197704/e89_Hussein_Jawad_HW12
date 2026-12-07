@@ -24,12 +24,14 @@ Both notebooks use the **OpenAI Agents SDK** (`pip install openai-agents`, impor
 4. **Runtime → Run all**. The first cell installs `openai-agents`; the next one mounts Google Drive (Colab asks for permission) and moves into the HW12 folder.
 5. **File → Download → Download .ipynb**.
 
-Problem 1 makes about 25 model calls and Problem 2 about 30-50 (the coordinator, four specialists and the guardrail agent, for the first plan and the revision), so each notebook takes a few minutes.
+Problem 1 makes about 40 model calls (triage, language agent, Synthesizer and guardrail agent for each test message) and Problem 2 about 30-50 (the coordinator, four specialists and the guardrail agent, for the first plan and the revision), so each notebook takes a few minutes.
 
 ### Troubleshooting
 
 | Problem | Fix |
 |---|---|
+| The install cell prints pip dependency-conflict warnings | Usually harmless: `openai-agents` upgrades a few packages Colab already has. Carry on |
+| Colab asks to restart the session after the install | **Runtime → Restart session**, then **Runtime → Run all** again (the install is quick the second time) |
 | `OPENAI_API_KEY not found` | The `.env` file is missing from the HW12 folder, or `PROJECT_DIR` points to another folder |
 | `model_not_found` | Change `MODEL` (Problem 1) or `TRAVEL_MODEL` (Problem 2) in Step 1 to a model your OpenAI account can use |
 | `MaxTurnsExceeded` in Problem 2 | Run Step 9 again; the agents' choices vary from run to run |
