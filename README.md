@@ -32,8 +32,8 @@ Problem 1 makes about 40 model calls (triage, language agent, Synthesizer and gu
 |---|---|
 | The install cell prints pip dependency-conflict warnings | Usually harmless: `openai-agents` upgrades a few packages Colab already has. Carry on |
 | Colab asks to restart the session after the install | **Runtime → Restart session**, then **Runtime → Run all** again (the install is quick the second time) |
-| `No .env file in /content/drive/MyDrive/...` | Copy the `.env` file from your HW11 folder into the HW12 folder (check it isn't named `.env.txt`), or fix `PROJECT_DIR` |
-| `The .env file has no OPENAI_API_KEY=... line` | Open `.env` and make sure it has the line `OPENAI_API_KEY=sk-...` |
+| `No file named .env in /content/drive/MyDrive/...` | Look at the `env files` line printed by the cell before: the file may be called `.env.txt`, `Copy of .env` or `.env.gdoc` (a Google Doc is not a text file). Upload a plain-text file named exactly `.env` (e.g. the one from your HW11 folder) |
+| `No OPENAI_API_KEY line in .env; names found: [...]` | The file is there but the key line is named differently (the names in the file are listed). Make the line `OPENAI_API_KEY=sk-...` |
 | `model_not_found` | Change `MODEL` (Problem 1) or `TRAVEL_MODEL` (Problem 2) in Step 1 to a model your OpenAI account can use |
 | `MaxTurnsExceeded` in Problem 2 | Run Step 9 again; the agents' choices vary from run to run |
 | `RuntimeError: No plan passed the output guardrail` in Problem 2 | The output guardrail rejected both attempts (Step 9 prints why); run Step 9 again |
