@@ -33,4 +33,4 @@ Problem 1 makes about 25 model calls and Problem 2 about 30-50 (the coordinator,
 | `OPENAI_API_KEY not found` | The `.env` file is missing from the HW12 folder, or `PROJECT_DIR` points to another folder |
 | `model_not_found` | Change `MODEL` (Problem 1) or `TRAVEL_MODEL` (Problem 2) in Step 1 to a model your OpenAI account can use |
 | `MaxTurnsExceeded` in Problem 2 | Run Step 9 again; the agents' choices vary from run to run |
-| `NameError: name 'result' is not defined` in Problem 2 | The output guardrail rejected both attempts (Step 9 prints why); run Step 9 again |
+| `RuntimeError: No plan passed the output guardrail` in Problem 2 | The output guardrail rejected both attempts (Step 9 prints why); run Step 9 again |
