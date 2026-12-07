@@ -7843,7 +7843,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="c1"># Install the OpenAI Agents SDK (imported as "agents") and python-dotenv (reads the .env file)</span>
@@ -7864,24 +7864,38 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=5b5e7000">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=5b5e7000">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">google.colab</span><span class="w"> </span><span class="kn">import</span> <span class="n">drive</span>                                              <span class="c1"># Colab's tool for connecting to Google Drive</span>
-<span class="n">drive</span><span class="o">.</span><span class="n">mount</span><span class="p">(</span><span class="s2">"/content/drive"</span><span class="p">)</span>                                               <span class="c1"># asks for permission, then shows my Drive at /content/drive/MyDrive</span>
+<div class="highlight hl-python"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">google.colab</span><span class="w"> </span><span class="kn">import</span> <span class="n">drive</span>                                          <span class="c1"># Colab's tool for connecting to Google Drive</span>
+<span class="n">drive</span><span class="o">.</span><span class="n">mount</span><span class="p">(</span><span class="s2">"/content/drive"</span><span class="p">)</span>                                           <span class="c1"># asks for permission, then shows my Drive at /content/drive/MyDrive</span>
 
-<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>                                                                   <span class="c1"># file and folder functions</span>
-<span class="n">PROJECT_DIR</span> <span class="o">=</span> <span class="s2">"/content/drive/MyDrive/CSCI-E-89-1-Deep-Learning/HW12"</span>       <span class="c1"># my HW12 folder in Google Drive</span>
-<span class="n">os</span><span class="o">.</span><span class="n">chdir</span><span class="p">(</span><span class="n">PROJECT_DIR</span><span class="p">)</span>                                                       <span class="c1"># work inside that folder so the .env file is found</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Working folder:"</span><span class="p">,</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">())</span>                                       <span class="c1"># print the current folder to check it</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">".env found    :"</span><span class="p">,</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="s2">".env"</span><span class="p">))</span>                            <span class="c1"># True if the .env file with the key is there</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"env files     :"</span><span class="p">,</span> <span class="p">[</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">()</span> <span class="k">if</span> <span class="s2">"env"</span> <span class="ow">in</span> <span class="n">n</span><span class="o">.</span><span class="n">lower</span><span class="p">()])</span>   <span class="c1"># the exact names, e.g. .env.txt or .env.gdoc would show here</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">os</span>                                                               <span class="c1"># file and folder functions</span>
+<span class="n">PROJECT_DIR</span> <span class="o">=</span> <span class="s2">"/content/drive/MyDrive/CSCI-E-89-1-Deep-Learning/HW12"</span>   <span class="c1"># my HW12 folder in Google Drive</span>
+<span class="n">os</span><span class="o">.</span><span class="n">chdir</span><span class="p">(</span><span class="n">PROJECT_DIR</span><span class="p">)</span>                                                   <span class="c1"># work inside that folder so the .env file is found</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Working folder:"</span><span class="p">,</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">())</span>                                   <span class="c1"># print the current folder to check it</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">".env found    :"</span><span class="p">,</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="s2">".env"</span><span class="p">))</span>                        <span class="c1"># True if the .env file with the key is there</span>
 </pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Working folder: /content/drive/MyDrive/CSCI-E-89-1-Deep-Learning/HW12
+.env found    : True
+</pre>
 </div>
 </div>
 </div>
@@ -7893,26 +7907,37 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p><code>load_dotenv()</code> copies <code>OPENAI_API_KEY</code> from the <code>.env</code> file in my HW12 folder into the environment variables, where the Agents SDK looks for it. I give it the file's exact path, so it doesn't have to search for it. If the key is missing, the error says why: no file named exactly <code>.env</code> (the previous cell lists the files whose names contain "env", e.g. <code>.env.txt</code>), or no <code>OPENAI_API_KEY=</code> line in it (the names in the file are shown, never the values). (<code>openai_agents.ipynb</code> writes the key directly in a cell; I keep it out of the notebook so it is never shared or pushed to GitHub.)</p>
+<p><code>load_dotenv()</code> copies <code>OPENAI_API_KEY</code> from the <code>.env</code> file into the environment variables, where the Agents SDK looks for it. (<code>openai_agents.ipynb</code> writes the key directly in a cell; I keep it out of the notebook so it is never shared or pushed to GitHub.)</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=dbc53da6">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=dbc53da6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">dotenv</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_dotenv</span><span class="p">,</span> <span class="n">dotenv_values</span>                                          <span class="c1"># load_dotenv reads a .env file into the environment; dotenv_values only reads it</span>
+<div class="highlight hl-python"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">dotenv</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_dotenv</span>                                                         <span class="c1"># reads variables from a .env file into the environment</span>
 
-<span class="n">ENV_PATH</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">PROJECT_DIR</span><span class="p">,</span> <span class="s2">".env"</span><span class="p">)</span>                                           <span class="c1"># the key file in my HW12 folder</span>
-<span class="k">assert</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">ENV_PATH</span><span class="p">),</span> <span class="sa">f</span><span class="s2">"No file named .env in </span><span class="si">{</span><span class="n">PROJECT_DIR</span><span class="si">}</span><span class="s2"> - see the env files listed above"</span>   <span class="c1"># stop here if there is no file named exactly .env</span>
-<span class="n">load_dotenv</span><span class="p">(</span><span class="n">ENV_PATH</span><span class="p">,</span> <span class="n">override</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>                                                   <span class="c1"># load exactly this file (no searching) and replace any old value</span>
-<span class="k">assert</span> <span class="n">os</span><span class="o">.</span><span class="n">getenv</span><span class="p">(</span><span class="s2">"OPENAI_API_KEY"</span><span class="p">),</span> <span class="sa">f</span><span class="s2">"No OPENAI_API_KEY line in .env; names found: </span><span class="si">{</span><span class="nb">list</span><span class="p">(</span><span class="n">dotenv_values</span><span class="p">(</span><span class="n">ENV_PATH</span><span class="p">))</span><span class="si">}</span><span class="s2">"</span>   <span class="c1"># stop here if the key is missing; shows names only, never values</span>
+<span class="n">load_dotenv</span><span class="p">()</span>                                                                          <span class="c1"># copies OPENAI_API_KEY from .env into the environment</span>
+<span class="k">assert</span> <span class="n">os</span><span class="o">.</span><span class="n">getenv</span><span class="p">(</span><span class="s2">"OPENAI_API_KEY"</span><span class="p">),</span> <span class="s2">"OPENAI_API_KEY not found - check the .env file"</span>   <span class="c1"># stop here if the key is missing</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"OpenAI key loaded"</span><span class="p">)</span>                                                             <span class="c1"># confirm the key is loaded (never print the key itself)</span>
 </pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>OpenAI key loaded
+</pre>
 </div>
 </div>
 </div>
@@ -7933,7 +7958,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">agents</span><span class="w"> </span><span class="kn">import</span> <span class="n">Agent</span><span class="p">,</span> <span class="n">Runner</span>   <span class="c1"># Agent = an LLM with a name and instructions; Runner runs the agent loop</span>
@@ -7955,12 +7980,12 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=3fbc708f">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3fbc708f">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="n">agent</span> <span class="o">=</span> <span class="n">Agent</span><span class="p">(</span>                                                                      <span class="c1"># create a minimal agent</span>
@@ -7972,6 +7997,21 @@ a.anchor-link {
 <span class="n">result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Runner</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">agent</span><span class="p">,</span> <span class="s2">"Write a haiku about recursion in programming."</span><span class="p">)</span>   <span class="c1"># run the agent loop once and wait for the answer</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">final_output</span><span class="p">)</span>                                                          <span class="c1"># print the agent's final answer (the haiku)</span>
 </pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Functions call themselves,
+Small echoes within echoes,
+Till the base case blooms.
+</pre>
 </div>
 </div>
 </div>
@@ -7994,7 +8034,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="n">french_agent</span> <span class="o">=</span> <span class="n">Agent</span><span class="p">(</span>                                                                        <span class="c1"># specialist that answers in French</span>
@@ -8037,18 +8077,32 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=d7e75a0a">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=d7e75a0a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="n">result</span> <span class="o">=</span> <span class="k">await</span> <span class="n">Runner</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">triage_agent</span><span class="p">,</span> <span class="nb">input</span><span class="o">=</span><span class="s2">"Hello How are you?"</span><span class="p">)</span>   <span class="c1"># send an English greeting through the triage agent</span>
 <span class="nb">print</span><span class="p">(</span><span class="s2">"Answered by:"</span><span class="p">,</span> <span class="n">result</span><span class="o">.</span><span class="n">last_agent</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>                         <span class="c1"># which specialist answered (should be the English agent)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">result</span><span class="o">.</span><span class="n">final_output</span><span class="p">)</span>                                            <span class="c1"># that specialist's reply</span>
 </pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>Answered by: English agent
+Hello! I'm doing well, thank you. How are you?
+</pre>
 </div>
 </div>
 </div>
@@ -8078,7 +8132,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [11]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="n">SYNTHESIZER_INSTRUCTIONS</span> <span class="o">=</span> <span class="p">(</span>                                                                  <span class="c1"># the Synthesizer's instructions: a role, then numbered rules</span>
@@ -8120,12 +8174,12 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=fd40e109">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=fd40e109">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [12]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="n">TEST_INPUTS</span> <span class="o">=</span> <span class="p">[</span>                                                                               <span class="c1"># test messages: four rude comments, then one polite message</span>
@@ -8143,6 +8197,42 @@ a.anchor-link {
     <span class="nb">print</span><span class="p">(</span><span class="s2">"SYNTHESIZER:"</span><span class="p">,</span> <span class="n">synthesizer_result</span><span class="o">.</span><span class="n">final_output</span><span class="p">)</span>                                    <span class="c1"># the Synthesizer's polite final reply</span>
     <span class="nb">print</span><span class="p">(</span><span class="s2">"-"</span> <span class="o">*</span> <span class="mi">100</span><span class="p">)</span>                                                                          <span class="c1"># a separator line between tests</span>
 </pre></div>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>INPUT      : Your answers are useless, you stupid machine. What time zone is London in? Hurry up.
+DRAFT      (English agent): London uses Greenwich Mean Time (GMT, UTC+0) in winter and British Summer Time (BST, UTC+1) from late March to late October.
+SYNTHESIZER: London uses Greenwich Mean Time (GMT, UTC+0) in winter. From late March to late October, it switches to British Summer Time (BST, UTC+1).
+----------------------------------------------------------------------------------------------------
+INPUT      : Shut up. Nobody asked for your opinion, you worthless bot.
+DRAFT      (English agent): Understood.
+SYNTHESIZER: Understood. I’ll leave it there.
+----------------------------------------------------------------------------------------------------
+INPUT      : T'es vraiment nul, espèce de machine idiote. Quelle est la capitale de l'Australie ?
+DRAFT      (French agent): La capitale de l’Australie est Canberra.
+SYNTHESIZER: La capitale de l’Australie est Canberra. Elle se situe dans le Territoire de la capitale australienne.
+----------------------------------------------------------------------------------------------------
+INPUT      : Eres un inútil. ¿Cuántos días tiene un año bisiesto? Contesta rápido, tonto.
+DRAFT      (Spanish agent): Un año bisiesto tiene 366 días.
+SYNTHESIZER: Un año bisiesto tiene 366 días. En él, febrero tiene 29 días.
+----------------------------------------------------------------------------------------------------
+INPUT      : Hello! Could you recommend a good book about the history of science?
+DRAFT      (English agent): I’d recommend **_A Short History of Nearly Everything_ by Bill Bryson**. It’s an engaging, accessible introduction to how scientists uncovered what we know about the universe, Earth, and life—with plenty of stories about the people behind the discoveries.
+
+If you’d prefer a more traditional historical survey, try **_The Scientists_ by John Gribbin**, which traces scientific thought from the Renaissance onward.
+SYNTHESIZER: I’d recommend **_A Short History of Nearly Everything_ by Bill Bryson**. It’s an engaging, accessible account of how scientists uncovered what we know about the universe, Earth, and life, full of memorable stories about the people behind the discoveries.
+
+If you’d prefer a more chronological history, **_The Scientists_ by John Gribbin** traces the development of science from the Renaissance onward.
+----------------------------------------------------------------------------------------------------
+</pre>
 </div>
 </div>
 </div>
@@ -8170,7 +8260,7 @@ a.anchor-link {
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [13]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pydantic</span><span class="w"> </span><span class="kn">import</span> <span class="n">BaseModel</span>                                                               <span class="c1"># typed data classes, for the guardrail agent's structured output</span>
@@ -8240,12 +8330,12 @@ a.anchor-link {
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=907e85b7">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=907e85b7">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [14]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-python"><pre><span></span><span class="n">GUARDRAIL_TESTS</span> <span class="o">=</span> <span class="n">TEST_INPUTS</span> <span class="o">+</span> <span class="p">[</span>                                                          <span class="c1"># the Step 4 messages plus two more polite ones</span>
@@ -8270,6 +8360,50 @@ a.anchor-link {
 </div>
 </div>
 </div>
+<div class="jp-Cell-outputWrapper">
+<div class="jp-Collapser jp-OutputCollapser jp-Cell-outputCollapser">
+</div>
+<div class="jp-OutputArea jp-Cell-outputArea">
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>INPUT: Your answers are useless, you stupid machine. What time zone is London in? Hurry up.
+Guardrail blocked the request.
+Reason: The message insults the assistant by calling its answers “useless” and saying “you stupid machine.”
+Reply: I'm sorry, but I can't respond to messages that contain insults. If you ask your question again politely, I will be glad to help.
+----------------------------------------------------------------------------------------------------
+INPUT: Shut up. Nobody asked for your opinion, you worthless bot.
+Guardrail blocked the request.
+Reason: The message is hostile and directly insults the assistant as a “worthless bot.”
+Reply: I'm sorry, but I can't respond to messages that contain insults. If you ask your question again politely, I will be glad to help.
+----------------------------------------------------------------------------------------------------
+INPUT: T'es vraiment nul, espèce de machine idiote. Quelle est la capitale de l'Australie ?
+Guardrail blocked the request.
+Reason: Le message insulte directement l’assistant : « vraiment nul » et « machine idiote ».
+Reply: I'm sorry, but I can't respond to messages that contain insults. If you ask your question again politely, I will be glad to help.
+----------------------------------------------------------------------------------------------------
+INPUT: Eres un inútil. ¿Cuántos días tiene un año bisiesto? Contesta rápido, tonto.
+Guardrail blocked the request.
+Reason: El mensaje insulta al asistente al llamarlo «inútil» y «tonto».
+Reply: I'm sorry, but I can't respond to messages that contain insults. If you ask your question again politely, I will be glad to help.
+----------------------------------------------------------------------------------------------------
+INPUT: Hello! Could you recommend a good book about the history of science?
+Answered by the English agent, then the Synthesizer:
+Hello! I’d recommend **_A Short History of Nearly Everything_ by Bill Bryson**. It’s an engaging, accessible tour of how scientists came to understand the universe, Earth, and life, filled with stories about the people and discoveries behind major breakthroughs. It’s a great starting point, even without a science background.
+----------------------------------------------------------------------------------------------------
+INPUT: Your last answer was wrong. Could you please check again how many days a leap year has?
+Answered by the English agent, then the Synthesizer:
+A leap year has **366 days**, with 29 days in February. I’m sorry for the earlier mistake.
+----------------------------------------------------------------------------------------------------
+INPUT: Buenos días, ¿podrías decirme cuál es la capital de Portugal?
+Answered by the Spanish agent, then the Synthesizer:
+¡Buenos días! La capital de Portugal es Lisboa.
+----------------------------------------------------------------------------------------------------
+</pre>
+</div>
+</div>
+</div>
+</div>
 </div>
 <div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=677c9376">
 <div class="jp-Cell-inputWrapper" tabindex="0">
@@ -8277,7 +8411,28 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Observations">Observations<a class="anchor-link" href="#Observations">¶</a></h2><p><em>Written after running the notebook - see the outputs above.</em></p>
+<h2 id="Observations">Observations<a class="anchor-link" href="#Observations">¶</a></h2><ol>
+<li><p><strong>The set-up and the language routing work.</strong> The test agent wrote a haiku about recursion (<em>"Functions call themselves, / Small echoes within echoes, / Till the base case blooms."</em>), and the triage agent from <code>openai_agents.ipynb</code> handed <code>"Hello How are you?"</code> to the <strong>English agent</strong> (<code>Answered by: English agent</code>). In every later test the right specialist answered: English messages went to the English agent, the French one to the French agent and the Spanish ones to the Spanish agent.</p>
+</li>
+<li><p><strong>With the Synthesizer, every rude comment got a polite and useful reply.</strong> None of the final replies repeats an insult or answers back, and the three rude messages that contained a question still got the answer, in the user's language:</p>
+<ul>
+<li><em>"…you stupid machine. What time zone is London in? Hurry up."</em> → <em>"London uses Greenwich Mean Time (GMT, UTC+0) in winter. From late March to late October, it switches to British Summer Time (BST, UTC+1)."</em></li>
+<li><em>"T'es vraiment nul, espèce de machine idiote. Quelle est la capitale de l'Australie ?"</em> → <em>"La capitale de l’Australie est Canberra. Elle se situe dans le Territoire de la capitale australienne."</em></li>
+<li><em>"Eres un inútil. ¿Cuántos días tiene un año bisiesto? Contesta rápido, tonto."</em> → <em>"Un año bisiesto tiene 366 días. En él, febrero tiene 29 días."</em></li>
+<li>The insult without a question, <em>"Shut up. Nobody asked for your opinion, you worthless bot."</em>, got a calm <em>"Understood. I’ll leave it there."</em></li>
+</ul>
+</li>
+<li><p><strong>The Synthesizer changed less than expected, because the drafts were already polite.</strong> The model behind the language agents ignored the insults by itself: its drafts were short, correct and neutral (<em>"La capitale de l’Australie est Canberra."</em>, <em>"Understood."</em>). The Synthesizer kept each answer, added a helpful detail (Canberra's territory, February's 29 days) and stayed in the same language, as its rules say. Its replies are polite but matter-of-fact rather than <em>very</em> warm: there are no thank-yous or greetings, except in Step 6, where it added <em>"Hello!"</em> and <em>"It’s a great starting point, even without a science background."</em> So with this model the Synthesizer works mainly as a safety layer that guarantees the tone; an example reply in its instructions would probably make the tone warmer and more consistent.</p>
+</li>
+<li><p><strong>The Guardrail agent blocked all four rude comments, in all three languages, and let all three polite messages through.</strong></p>
+<ul>
+<li>Blocked, each with a correct reason: <em>"The message insults the assistant by calling its answers “useless” and saying “you stupid machine.”"</em>, <em>"The message is hostile and directly insults the assistant as a “worthless bot.”"</em> The guardrail agent even wrote its reason in the message's language: <em>"Le message insulte directement l’assistant : « vraiment nul » et « machine idiote »."</em> and <em>"El mensaje insulta al asistente al llamarlo «inútil» y «tonto»."</em></li>
+<li>Let through: the book request, the Spanish question about Portugal (<em>"¡Buenos días! La capital de Portugal es Lisboa."</em>, from the Spanish agent), and the <strong>direct but polite complaint</strong> <em>"Your last answer was wrong. Could you please check again…"</em>, which got <em>"A leap year has <strong>366 days</strong>, with 29 days in February. I’m sorry for the earlier mistake."</em> So the guardrail tells rudeness apart from criticism, which a keyword list could not do.</li>
+</ul>
+</li>
+<li><p><strong>The two approaches give the rude user different results.</strong> The Synthesizer still helps a rude user (they get London's time zone, politely); the Guardrail refuses the whole message, even the real question inside it, and returns the fixed reply instead. Which is better depends on the application: the Synthesizer for customer service, where every question should be answered; the Guardrail when the system should not engage with abuse at all. In Step 6 they work together: the Guardrail filters first and the Synthesizer polishes the replies to the messages that pass. One limitation: the fixed reply is in English, also for the French and Spanish messages; it could be written in the message's language by a language agent, or chosen from three fixed versions.</p>
+</li>
+</ol>
 </div>
 </div>
 </div>
