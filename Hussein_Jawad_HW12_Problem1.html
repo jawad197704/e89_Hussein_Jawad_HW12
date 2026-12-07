@@ -7831,7 +7831,7 @@ a.anchor-link {
 <li><strong>Language agents.</strong> The system from <code>openai_agents.ipynb</code>, unchanged: three specialist agents (French, Spanish, English) and a triage agent that detects the language of the message and <strong>hands off</strong> to the right specialist.</li>
 <li><strong>Synthesizer agent.</strong> The lecture's agents-as-tools example (the Spanish/French translators) comes from the OpenAI Agents SDK examples, where it ends with a <code>synthesizer_agent</code>: a second run that receives the first run's history with <code>result.to_input_list()</code> and writes the final response. I use the same two runs: the triage run produces a draft reply in the user's language, and the Synthesizer, whose instructions are to be very polite whatever the tone of the input, writes the final reply from the user's message and the draft.</li>
 <li><strong>Test the Synthesizer.</strong> Four rude comments (in English, French and Spanish) and one polite message. For each I print the draft from the language agent and the final reply from the Synthesizer, so its effect can be seen.</li>
-<li><strong>Guardrail agent.</strong> The lecture's input-guardrail example, with rudeness instead of math homework: a guardrail agent with a structured output (<code>is_rude</code>, <code>reasoning</code>) checks the message; if it is rude, the <em>tripwire</em> stops the run with <code>InputGuardrailTripwireTriggered</code>, so no language agent answers, and the user gets a fixed polite message instead.</li>
+<li><strong>Guardrail agent.</strong> The lecture's input-guardrail example, with rudeness instead of math homework: a guardrail agent with a structured output (<code>is_rude</code>, <code>reasoning</code>) checks the message; if it is rude, the <em>tripwire</em> stops the run with <code>InputGuardrailTripwireTriggered</code>, so no language agent's answer is returned, and the user gets a fixed polite message instead.</li>
 <li><strong>Test the Guardrail.</strong> The same rude comments, plus polite messages (including a direct but polite complaint) to check that normal questions still get through.</li>
 </ol>
 <h2 id="Step-1---Set-up">Step 1 - Set up<a class="anchor-link" href="#Step-1---Set-up">¶</a></h2><p>Install the OpenAI Agents SDK (the package is <code>openai-agents</code>; it is imported as <code>agents</code>) and <code>python-dotenv</code>, which reads the <code>.env</code> file.</p>
@@ -8151,14 +8151,14 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Step-5---The-Guardrail-agent">Step 5 - The Guardrail agent<a class="anchor-link" href="#Step-5---The-Guardrail-agent">¶</a></h2><p>This is the lecture's blocking input guardrail, with "rude" in place of "math homework":</p>
+<h2 id="Step-5---The-Guardrail-agent">Step 5 - The Guardrail agent<a class="anchor-link" href="#Step-5---The-Guardrail-agent">¶</a></h2><p>This is the lecture's input guardrail (the slides "A Blocking Guardrail"), with "rude" in place of "math homework":</p>
 <ul>
 <li><code>RudenessOutput</code> plays the role of the lecture's <code>MathHomeworkOutput</code>: with <code>output_type=RudenessOutput</code> the guardrail agent must return a real <code>bool</code> and a short reason.</li>
 <li><code>rudeness_guardrail</code> runs the guardrail agent on the user's message and returns a <code>GuardrailFunctionOutput</code>; <code>tripwire_triggered=True</code> makes the Runner raise <code>InputGuardrailTripwireTriggered</code>, so the protected agent's answer is never returned.</li>
 <li>In the current SDK an input guardrail runs at the same time as the agent unless <code>run_in_parallel=False</code> is given; the agent may start, but when the tripwire fires its answer is never returned. The language agents have no tools, so the lecture's plain <code>@input_guardrail</code> is enough here (Problem 2, where agents call tools, uses the blocking version).</li>
 <li>As in the lecture, the guardrail goes into the agent's <code>input_guardrails=[...]</code>. Input guardrails run only on the first agent of a run, so I attach it to a triage agent - the entry point of the system - with the same instructions and handoffs as before.</li>
 </ul>
-<p>A blocked message gets a fixed polite answer written in code, so no model replies to the insult.</p>
+<p>A blocked message gets a fixed polite answer written in code, so the user never sees a model's reply to the insult.</p>
 </div>
 </div>
 </div>
